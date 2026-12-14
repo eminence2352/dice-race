@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "355561466560",
+    "project_id": "dice-race-sdp-adib",
+    "storage_bucket": "dice-race-sdp-adib.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:355561466560:android:093e76bc79b6ee5060db25",
+        "android_client_info": {
+          "package_name": "com.adib.dicerace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL4coOCwZmHtZgA_jfboYBGRLccBIfOsw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
